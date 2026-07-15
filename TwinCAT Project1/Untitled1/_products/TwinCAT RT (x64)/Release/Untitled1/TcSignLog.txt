@@ -1,0 +1,8 @@
+* SHA1 certificate *********************
+"C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x86\signtool.exe" sign /fd sha1 /as /s "PrivateCertStore" /n "MyTestSigningCert" "C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx"
+Done Adding Additional Store
+Successfully signed: C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx
+****************************************
+* TwinCAT certificate ******************
+"C:\Program Files (x86)\Beckhoff\TwinCAT\3.1\SDK\bin\TcSignTool.exe" sign "C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx" /f "C:\ProgramData\Beckhoff\TwinCAT\3.1\CustomConfig\Certificates\ddj.tccert" /p "1" /q
+****************************************

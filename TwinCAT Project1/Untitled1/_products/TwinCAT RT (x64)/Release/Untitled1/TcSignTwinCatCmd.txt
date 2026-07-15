@@ -1,0 +1,1 @@
+"C:\Program Files (x86)\Beckhoff\TwinCAT\3.1\SDK\bin\TcSignTool.exe" sign "C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx" /f "C:\ProgramData\Beckhoff\TwinCAT\3.1\CustomConfig\Certificates\ddj.tccert" /p "1" /q

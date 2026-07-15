@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_AdsTrajectory" Id="{c8e2d3f6-45d4-4565-9f3f-6c6461d64f3a}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'linkalways'}
+VAR_GLOBAL
+    Axis1TargetPosition AT %I* : DINT;
+    Axis2TargetPosition AT %I* : DINT;
+    Axis1ActualPosition AT %I* : DINT;
+    Axis2ActualPosition AT %I* : DINT;
+END_VAR
+]]></Declaration>
+  </GVL>
+</TcPlcObject>

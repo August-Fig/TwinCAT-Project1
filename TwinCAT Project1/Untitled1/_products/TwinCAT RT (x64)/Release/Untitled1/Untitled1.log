@@ -1,0 +1,10 @@
+﻿  Extracting version information from 'C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\Untitled1.rc' importing additional information from 'C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\Untitled1.tmc and 'C:\Program Files (x86)\Beckhoff\TwinCAT\3.1\SDK\\TwinCATVersion.xml'
+  ExtractVersionInfo header file "C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1\\Untitled1Version.h" is up-to-date!
+  Module1.cpp
+  Untitled1ClassFactory.cpp
+  Untitled1.vcxproj -> C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx
+  Signing output with Windows certificate 'MyTestSigningCert'
+  Done Adding Additional Store
+  Successfully signed: C:\Users\Z_zy_\Desktop\DGJ\TwinCAT\TwinCAT Project1\TwinCAT Project1\Untitled1\_products\TwinCAT RT (x64)\Release\Untitled1.tmx
+  
+  Signing output with TwinCAT certificate 'ddj.tccert'

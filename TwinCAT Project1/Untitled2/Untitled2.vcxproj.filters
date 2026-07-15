@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemGroup>
+		<Filter Include="Header Files">
+			<UniqueIdentifier>{a55ad022-30f1-4549-84c8-99aa833961dc}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="Source Files">
+			<UniqueIdentifier>{f57290c4-e10e-42f7-a406-73f91942385c}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="TwinCAT RT Files">
+			<UniqueIdentifier>{e2483dda-9188-4349-8778-e7e3a2c2ae2e}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="TwinCAT OS Files">
+			<UniqueIdentifier>{0d075181-4adf-444c-a64b-c086d95e6aba}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="TMC Files">
+			<UniqueIdentifier>{74b388fe-3316-48e6-87b7-08825a26d5d5}</UniqueIdentifier>
+		</Filter>
+	</ItemGroup>
+	<ItemGroup>
+		<ClInclude Include="TcPch.h">
+			<Filter>Header Files</Filter>
+		</ClInclude>
+		<ClInclude Include="Untitled2ClassFactory.h">
+			<Filter>Header Files</Filter>
+		</ClInclude>
+		<ClInclude Include="Untitled2Interfaces.h">
+			<Filter>Header Files</Filter>
+		</ClInclude>
+		<ClInclude Include="Untitled2Services.h">
+			<Filter>Header Files</Filter>
+		</ClInclude>
+		<ClInclude Include="Untitled2Driver.h">
+			<Filter>TwinCAT RT Files</Filter>
+		</ClInclude>
+	</ItemGroup>
+	<ItemGroup>
+		<ClCompile Include="TcPch.cpp">
+			<Filter>Source Files</Filter>
+		</ClCompile>
+		<ClCompile Include="Untitled2ClassFactory.cpp">
+			<Filter>Source Files</Filter>
+		</ClCompile>
+		<ClCompile Include="Untitled2Driver.cpp">
+			<Filter>TwinCAT RT Files</Filter>
+		</ClCompile>
+		<ClCompile Include="Untitled2Main.cpp">
+			<Filter>TwinCAT OS Files</Filter>
+		</ClCompile>
+	</ItemGroup>
+	<ItemGroup>
+		<ResourceCompile Include="Untitled2.rc">
+			<Filter>Source Files</Filter>
+		</ResourceCompile>
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="Untitled2.tmc">
+			<Filter>TMC Files</Filter>
+		</None>
+	</ItemGroup>
+</Project>

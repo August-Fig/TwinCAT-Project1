@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{70d4b700-9409-436d-b1a9-8de0547356aa}">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+    nAdsTrajectoryDummy : DINT;
+END_VAR
+]]>
+    </Declaration>
+    <Implementation>
+      <ST><![CDATA[nAdsTrajectoryDummy := GVL_AdsTrajectory.Axis1TargetPosition
+    + GVL_AdsTrajectory.Axis2TargetPosition
+    + GVL_AdsTrajectory.Axis1ActualPosition
+    + GVL_AdsTrajectory.Axis2ActualPosition;
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
